@@ -1,15 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace OpenVR_Autostarter;
 
-namespace OpenVR_Autostarter
+public enum StartStopAction
 {
-    public enum StartStopAction
-    {
-        START_PROGRAM,
-        STOP_PROGRAM,
-        DO_NOTHING
-    }
+    START_PROGRAM,
+    STOP_PROGRAM,
+    DO_NOTHING
 }

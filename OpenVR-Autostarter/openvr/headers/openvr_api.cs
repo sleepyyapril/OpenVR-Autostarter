@@ -6,16 +6,13 @@
 //=============================================================================
 #if !OPENVR_XR_API
 
-using System;
 using System.Runtime.InteropServices;
-using Valve.VR;
 
 #if UNITY_5_3_OR_NEWER
 using UnityEngine;
 #endif
 
-namespace Valve.VR
-{
+namespace Valve.VR;
 
 [StructLayout(LayoutKind.Sequential)]
 public struct IVRSystem
@@ -2190,7 +2187,7 @@ public class CVRSystem
 	{
 #if !UNITY_METRO
 		if ((System.Environment.OSVersion.Platform == System.PlatformID.MacOSX) ||
-				(System.Environment.OSVersion.Platform == System.PlatformID.Unix))
+		    (System.Environment.OSVersion.Platform == System.PlatformID.Unix))
 		{
 			PollNextEventUnion u;
 			VREvent_t_Packed event_packed = new VREvent_t_Packed();
@@ -2236,7 +2233,7 @@ public class CVRSystem
 	{
 #if !UNITY_METRO
 		if ((System.Environment.OSVersion.Platform == System.PlatformID.MacOSX) ||
-				(System.Environment.OSVersion.Platform == System.PlatformID.Unix))
+		    (System.Environment.OSVersion.Platform == System.PlatformID.Unix))
 		{
 			GetControllerStateUnion u;
 			VRControllerState_t_Packed state_packed = new VRControllerState_t_Packed(pControllerState);
@@ -2267,7 +2264,7 @@ public class CVRSystem
 	{
 #if !UNITY_METRO
 		if ((System.Environment.OSVersion.Platform == System.PlatformID.MacOSX) ||
-				(System.Environment.OSVersion.Platform == System.PlatformID.Unix))
+		    (System.Environment.OSVersion.Platform == System.PlatformID.Unix))
 		{
 			GetControllerStateWithPoseUnion u;
 			VRControllerState_t_Packed state_packed = new VRControllerState_t_Packed(pControllerState);
@@ -3356,7 +3353,7 @@ public class CVROverlay
 	{
 #if !UNITY_METRO
 		if ((System.Environment.OSVersion.Platform == System.PlatformID.MacOSX) ||
-				(System.Environment.OSVersion.Platform == System.PlatformID.Unix))
+		    (System.Environment.OSVersion.Platform == System.PlatformID.Unix))
 		{
 			PollNextOverlayEventUnion u;
 			VREvent_t_Packed event_packed = new VREvent_t_Packed();
@@ -3762,7 +3759,7 @@ public class CVRRenderModels
 		IntPtr pchComponentNameUtf8 = Utils.ToUtf8(pchComponentName);
 #if !UNITY_METRO
 		if ((System.Environment.OSVersion.Platform == System.PlatformID.MacOSX) ||
-				(System.Environment.OSVersion.Platform == System.PlatformID.Unix))
+		    (System.Environment.OSVersion.Platform == System.PlatformID.Unix))
 		{
 			GetComponentStateUnion u;
 			VRControllerState_t_Packed state_packed = new VRControllerState_t_Packed(pControllerState);
@@ -8214,7 +8211,5 @@ public class OpenVR
 }
 
 
-
-}
 #endif
 
